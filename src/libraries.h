@@ -1,0 +1,27 @@
+#ifndef LIB_H
+#define LIB_H
+#include <vector>
+#include <cstdint>
+#include <algorithm>
+#include <iostream>
+#include <math.h>
+#include <stdio.h>
+#include <stdint.h>
+#include <cstdlib>
+#include <assert.h>
+#include <time.h>
+#include <cstring>
+#include <chrono> 
+#include <string>
+#include <unordered_map>
+#include <unordered_set>
+#include <omp.h>
+#include <atomic>
+#include <unistd.h>
+#include <numeric>
+#include <queue>
+#include <sys/stat.h>
+#include <sys/types.h>
+#include <errno.h>
+#include <fstream>
+#endif
