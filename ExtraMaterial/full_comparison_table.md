@@ -1,303 +1,2551 @@
-# Full comparison table
+## Dense graphs
 
+<table>
+  <thead>
+    <tr>
+      <th align="left">Instance</th>
+      <th align="center">γ</th>
+      <th align="center">|C<sup>*</sup>|</th>
+      <th align="center">B&amp;B</th>
+      <th align="center"><strong>F1 <a href="#ref-1">[1]</a></strong></th>
+      <th align="center"><strong>F3 <a href="#ref-2">[2]</a></strong></th>
+      <th align="center"><strong>RR <a href="#ref-3">[3]</a></strong></th>
+      <th align="center"><strong>Proposed ParCons</strong></th>
+      <th align="center"><strong>Proposed ParPeel</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="12" align="left">c-fat200-1</td>
+      <td align="center">1</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">13.11</td>
+      <td align="center">5.95</td>
+      <td align="center">0.05</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">736.98</td>
+      <td align="center">17.47</td>
+      <td align="center">0.53</td>
+      <td align="center"><strong>0.012</strong></td>
+      <td align="center">0.023</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">13</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1210.06</td>
+      <td align="center">10.33</td>
+      <td align="center">2.39</td>
+      <td align="center"><strong>0.016</strong></td>
+      <td align="center">0.022</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">14</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1310.38</td>
+      <td align="center">9.38</td>
+      <td align="center">14.33</td>
+      <td align="center">0.035</td>
+      <td align="center"><strong>0.022</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">16</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3554.00</td>
+      <td align="center">5.80</td>
+      <td align="center">87.56</td>
+      <td align="center">0.122</td>
+      <td align="center"><strong>0.021</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">19</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">3.04</td>
+      <td align="center"><strong>0.027</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">24</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">102</td>
+      <td align="center"><strong>0.021</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">30</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.40</td>
+      <td align="center">38</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;8 hrs</td>
+      <td align="center"><strong>0.023</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.30</td>
+      <td align="center">52</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;8 hrs</td>
+      <td align="center"><strong>0.018</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.20</td>
+      <td align="center">81</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;8 hrs</td>
+      <td align="center"><strong>0.008</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.10</td>
+      <td align="center">155</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;8 hrs</td>
+      <td align="center"><strong>0.010</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="11" align="left">c-fat200-2</td>
+      <td align="center">1</td>
+      <td align="center">24</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">11.00</td>
+      <td align="center">369.17</td>
+      <td align="center">2.23</td>
+      <td align="center">0.041</td>
+      <td align="center"><strong>0.016</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">25</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1142.48</td>
+      <td align="center">197.55</td>
+      <td align="center">1397.16</td>
+      <td align="center">24.2</td>
+      <td align="center"><strong>0.042</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">26</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1988.50</td>
+      <td align="center">249.56</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">308</td>
+      <td align="center"><strong>0.043</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">29</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3088.20</td>
+      <td align="center">143.00</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">2212</td>
+      <td align="center"><strong>0.039</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">32</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">142.16</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.042</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">38</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.038</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">47</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">58</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.017</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.40</td>
+      <td align="center">74</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.012</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.30</td>
+      <td align="center">101</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.016</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.20</td>
+      <td align="center">155</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="8" align="left">c-fat200-5</td>
+      <td align="center">1</td>
+      <td align="center">58</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>32.05</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.160</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">61</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>2079.05</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.206</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">65</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.203</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">70</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.234</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">79</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.212</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">96</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.261</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">119</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.079</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">148</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="14" align="left">hamming6-4</td>
+      <td align="center">1</td>
+      <td align="center">4</td>
+      <td align="center">15.90</td>
+      <td align="center">0.53</td>
+      <td align="center">13.81</td>
+      <td align="center">&lt;0.01</td>
+      <td align="center"><strong>0.003</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">4</td>
+      <td align="center">15.44</td>
+      <td align="center">18.27</td>
+      <td align="center">571.94</td>
+      <td align="center">0.02</td>
+      <td align="center"><strong>0.002</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">4</td>
+      <td align="center">16.01</td>
+      <td align="center">23.55</td>
+      <td align="center">996.11</td>
+      <td align="center">0.03</td>
+      <td align="center"><strong>0.002</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">4</td>
+      <td align="center">15.71</td>
+      <td align="center">26.09</td>
+      <td align="center">180.83</td>
+      <td align="center">&lt;0.01</td>
+      <td align="center"><strong>0.002</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">6</td>
+      <td align="center">891.47</td>
+      <td align="center">36.45</td>
+      <td align="center">955.95</td>
+      <td align="center">0.11</td>
+      <td align="center"><strong>0.003</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">8</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>0.006</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">16</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>0.707</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">32</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>2,401</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.41</td>
+      <td align="center">40</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>2,894</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.40</td>
+      <td align="center">42</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>496</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.39</td>
+      <td align="center">44</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.95</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.38</td>
+      <td align="center">46</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>33.7</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.37</td>
+      <td align="center">49</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>2.55</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.36</td>
+      <td align="center">53</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.084</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="6" align="left">hamming8-4</td>
+      <td align="center">1</td>
+      <td align="center">16</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>30.84</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">321</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td rowspan="10" align="left">johnson8-2-4</td>
+      <td align="center">1</td>
+      <td align="center">4</td>
+      <td align="center">296.07</td>
+      <td align="center">0.02</td>
+      <td align="center">0.19</td>
+      <td align="center">0.02</td>
+      <td align="center"><strong>0.001</strong></td>
+      <td align="center">0.125</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">4</td>
+      <td align="center">0.02</td>
+      <td align="center">1.39</td>
+      <td align="center">0.25</td>
+      <td align="center">&lt;0.01</td>
+      <td align="center"><strong>0.001</strong></td>
+      <td align="center">0.142</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">4</td>
+      <td align="center">0.11</td>
+      <td align="center">1.78</td>
+      <td align="center">0.20</td>
+      <td align="center">&lt;0.01</td>
+      <td align="center"><strong>0.001</strong></td>
+      <td align="center">0.162</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">4</td>
+      <td align="center">1.40</td>
+      <td align="center">2.34</td>
+      <td align="center">0.22</td>
+      <td align="center">&lt;0.01</td>
+      <td align="center"><strong>0.001</strong></td>
+      <td align="center">0.187</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">5</td>
+      <td align="center">0.36</td>
+      <td align="center">2.55</td>
+      <td align="center">0.86</td>
+      <td align="center">0.03</td>
+      <td align="center"><strong>0.002</strong></td>
+      <td align="center">0.204</td>
+    </tr>
+    <tr>
+      <td align="center">0.7</td>
+      <td align="center">8</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>0.003</strong></td>
+      <td align="center">0.259</td>
+    </tr>
+    <tr>
+      <td align="center">0.6</td>
+      <td align="center">16</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">0.213</td>
+      <td align="center"><strong>0.023</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.59</td>
+      <td align="center">16</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">0.295</td>
+      <td align="center"><strong>0.033</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.58</td>
+      <td align="center">18</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">0.588</td>
+      <td align="center"><strong>0.011</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.57</td>
+      <td align="center">21</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">1.165</td>
+      <td align="center"><strong>0.006</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">johnson8-4-4</td>
+      <td align="center">1</td>
+      <td align="center">14</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.14</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">12.78</td>
+      <td align="center">0.288</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">15</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">126.09</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">195.08</td>
+      <td align="center"><strong>2.7</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">17</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>296</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.79</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.78</td>
+      <td align="center">56</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">brock200-2</td>
+      <td align="center">1</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1315.750</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">38.50</td>
+      <td align="center"><strong>0.959</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">13</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">112.67</td>
+      <td align="center"><strong>2.4</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">16</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>98.9</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.52</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.51</td>
+      <td align="center">181</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.2</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">brock200-1</td>
+      <td align="center">1</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.77</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.76</td>
+      <td align="center">175</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>4.56</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">brock200-3</td>
+      <td align="center">1</td>
+      <td align="center">15</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3586.77</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>35.5</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">18</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>829</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.63</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.62</td>
+      <td align="center">179</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.324</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">brock200-4</td>
+      <td align="center">1</td>
+      <td align="center">17</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>304</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.68</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.67</td>
+      <td align="center">180</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.444</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">brock400-2</td>
+      <td align="center">1</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.76</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">397</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="left">brock400-4</td>
+      <td align="center">1</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.76</td>
+      <td align="center">396</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">396</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="6" align="left">keller4</td>
+      <td align="center">1</td>
+      <td align="center">11</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1295.20</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">475.38</td>
+      <td align="center"><strong>12</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">15</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>159</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.66</td>
+      <td align="center">154</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>98.7</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="8" align="left">p-hat300-1</td>
+      <td align="center">1</td>
+      <td align="center">8</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">2077.28</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3.24</td>
+      <td align="center"><strong>0.119</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">9</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3.53</td>
+      <td align="center"><strong>0.164</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">11</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">30.56</td>
+      <td align="center"><strong>0.579</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">358.16</td>
+      <td align="center"><strong>3.8</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">15</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>75</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.27</td>
+      <td align="center">271</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>680.2</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.26</td>
+      <td align="center">282</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.171</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.25</td>
+      <td align="center">293</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.192</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="11" align="left">p-hat300-2</td>
+      <td align="center">1</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.55</td>
+      <td align="center">263</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>1,887</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.54</td>
+      <td align="center">269</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>19.61</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.53</td>
+      <td align="center">275</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.730</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.52</td>
+      <td align="center">281</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.593</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.51</td>
+      <td align="center">287</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.625</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">293</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.637</strong></td>
+    </tr>
+  </tbody>
+</table>
 
-## Table 1
+## Sparse graphs
 
-| Instance     | γ    | &#124;C<sup>*</sup>&#124; | B&amp;B  | **F1 [&#91;1&#93;](#reference-1)** | **F3 [&#91;2&#93;](#reference-2)** | **RR [&#91;3&#93;](#reference-3)** | **Proposed ParCons** | **Proposed ParPeel** |
-| :----------- | :--: | :-----------------------: | :------: | :--------------------------------: | :--------------------------------: | :--------------------------------: | :------------------: | :------------------: |
-| c-fat200-1   | 1    | 12                        | &gt;3600 | 13.11                              | 5.95                               | 0.05                               | **ET**               | **ET**               |
-|              | 0.95 | 12                        | &gt;3600 | 736.98                             | 17.47                              | 0.53                               | **0.012**            | 0.023                |
-|              | 0.90 | 13                        | &gt;3600 | 1210.06                            | 10.33                              | 2.39                               | **0.016**            | 0.022                |
-|              | 0.85 | 14                        | &gt;3600 | 1310.38                            | 9.38                               | 14.33                              | 0.035                | **0.022**            |
-|              | 0.80 | 16                        | &gt;3600 | 3554.00                            | 5.80                               | 87.56                              | 0.122                | **0.021**            |
-|              | 0.70 | 19                        | -        | -                                  | -                                  | -                                  | 3.04                 | **0.027**            |
-|              | 0.60 | 24                        | -        | -                                  | -                                  | -                                  | 102                  | **0.021**            |
-|              | 0.50 | 30                        | -        | -                                  | -                                  | -                                  | **ET**               | **ET**               |
-|              | 0.40 | 38                        | -        | -                                  | -                                  | -                                  | &gt;8 hrs            | **0.023**            |
-|              | 0.30 | 52                        | -        | -                                  | -                                  | -                                  | &gt;8 hrs            | **0.018**            |
-|              | 0.20 | 81                        | -        | -                                  | -                                  | -                                  | &gt;8 hrs            | **0.008**            |
-|              | 0.10 | 155                       | -        | -                                  | -                                  | -                                  | &gt;8 hrs            | **0.010**            |
-| c-fat200-2   | 1    | 24                        | &gt;3600 | 11.00                              | 369.17                             | 2.23                               | 0.041                | **0.016**            |
-|              | 0.95 | 25                        | &gt;3600 | 1142.48                            | 197.55                             | 1397.16                            | 24.2                 | **0.042**            |
-|              | 0.90 | 26                        | &gt;3600 | 1988.50                            | 249.56                             | &gt;3600                           | 308                  | **0.043**            |
-|              | 0.85 | 29                        | &gt;3600 | 3088.20                            | 143.00                             | &gt;3600                           | 2212                 | **0.039**            |
-|              | 0.80 | 32                        | &gt;3600 | &gt;3600                           | 142.16                             | &gt;3600                           | &gt;3600             | **0.042**            |
-|              | 0.70 | 38                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.038**            |
-|              | 0.60 | 47                        | -        | -                                  | -                                  | -                                  | **ET**               | **ET**               |
-|              | 0.50 | 58                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.017**            |
-|              | 0.40 | 74                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.012**            |
-|              | 0.30 | 101                       | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.016**            |
-|              | 0.20 | 155                       | -        | -                                  | -                                  | -                                  | **ET**               | **ET**               |
-| c-fat200-5   | 1    | 58                        | &gt;3600 | **32.05**                          | &gt;3600                           | &gt;3600                           | &gt;3600             | **0.160**            |
-|              | 0.95 | 61                        | &gt;3600 | **2079.05**                        | &gt;3600                           | &gt;3600                           | &gt;3600             | **0.206**            |
-|              | 0.90 | 65                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | **0.203**            |
-|              | 0.85 | 70                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | **0.234**            |
-|              | 0.80 | 79                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | **0.212**            |
-|              | 0.70 | 96                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.261**            |
-|              | 0.60 | 119                       | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.079**            |
-|              | 0.50 | 148                       | -        | -                                  | -                                  | -                                  | **ET**               | **ET**               |
-| hamming6-4   | 1    | 4                         | 15.90    | 0.53                               | 13.81                              | &lt;0.01                           | **0.003**            | &gt;3600             |
-|              | 0.95 | 4                         | 15.44    | 18.27                              | 571.94                             | 0.02                               | **0.002**            | &gt;3600             |
-|              | 0.90 | 4                         | 16.01    | 23.55                              | 996.11                             | 0.03                               | **0.002**            | &gt;3600             |
-|              | 0.85 | 4                         | 15.71    | 26.09                              | 180.83                             | &lt;0.01                           | **0.002**            | &gt;3600             |
-|              | 0.80 | 6                         | 891.47   | 36.45                              | 955.95                             | 0.11                               | **0.003**            | &gt;3600             |
-|              | 0.70 | 8                         | -        | -                                  | -                                  | -                                  | **0.006**            | &gt;3600             |
-|              | 0.60 | 16                        | -        | -                                  | -                                  | -                                  | **0.707**            | &gt;3600             |
-|              | 0.50 |                           | -        | -                                  | -                                  | -                                  | **2,401**            | &gt;3600             |
-|              | 0.41 |                           | -        | -                                  | -                                  | -                                  | &gt;3600             | **2,894**            |
-|              | 0.40 | 42                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **496**              |
-|              | 0.39 | 44                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.95**             |
-|              | 0.38 | 46                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **33.7**             |
-|              | 0.37 | 49                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **2.55**             |
-|              | 0.36 | 53                        | -        | -                                  | -                                  | -                                  | &gt;3600             | **0.084**            |
-| hamming8-4   | 1    | 16                        | &gt;3600 | **30.84**                          | &gt;3600                           | &gt;3600                           | 321                  | &gt;3600             |
-|              | 0.95 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.65 | NA                        | -        | -                                  | -                                  | -                                  |                      | &gt;3600             |
-| johnson8-2-4 | 1    | 4                         | 296.07   | 0.02                               | 0.19                               | 0.02                               | **0.001**            | 0.125                |
-|              | 0.95 | 4                         | 0.02     | 1.39                               | 0.25                               | &lt;0.01                           | **0.001**            | 0.142                |
-|              | 0.90 | 4                         | 0.11     | 1.78                               | 0.20                               | &lt;0.01                           | **0.001**            | 0.162                |
-|              | 0.85 | 4                         | 1.40     | 2.34                               | 0.22                               | &lt;0.01                           | **0.001**            | 0.187                |
-|              | 0.80 | 5                         | 0.36     | 2.55                               | 0.86                               | 0.03                               | **0.002**            | 0.204                |
-|              | 0.7  | 8                         | -        | -                                  | -                                  | -                                  |                      | 0.259                |
-|              | 0.6  | 16                        | -        | -                                  | -                                  | -                                  |                      | 0.023                |
-| johnson8-4-4 | 1    | 14                        | &gt;3600 | **0.14**                           | &gt;3600                           | 12.78                              | 0.288                | &gt;3600             |
-|              | 0.95 | 15                        | &gt;3600 | 126.09                             | &gt;3600                           | 195.08                             | **2.7**              | &gt;3600             |
-|              | 0.90 | 17                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | **296**              | &gt;3600             |
-|              | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.79 | NA                        | -        | -                                  | -                                  | -                                  |                      | &gt;3600             |
-|              | 0.78 | 56                        | -        | -                                  | -                                  | -                                  |                      | ET                   |
-| brock200-2   | 1    | 12                        | &gt;3600 | 1315.750                           | &gt;3600                           | 38.50                              | **0.959**            | &gt;3600             |
-|              | 0.95 | 13                        | &gt;3600 | &gt;3600                           | &gt;3600                           | 112.67                             | **2.4**              | &gt;3600             |
-|              | 0.90 | 16                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | **98.9**             | &gt;3600             |
-|              | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|              | 0.52 | NA                        | -        | -                                  | -                                  | -                                  |                      | &gt;3600             |
-|              | 0.51 | 181                       | -        | -                                  | -                                  | -                                  |                      | 0.2                  |
-
-## Table 2
-
-| Instance   | γ    | &#124;C<sup>*</sup>&#124; | B&amp;B  | **F1 [&#91;1&#93;](#reference-1)** | **F3 [&#91;2&#93;](#reference-2)** | **RR [&#91;3&#93;](#reference-3)** | **Proposed ParCons** | **Proposed ParPeel** |
-| :--------- | :--: | :-----------------------: | :------: | :--------------------------------: | :--------------------------------: | :--------------------------------: | :------------------: | :------------------: |
-| brock200-1 | 1    | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.95 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.77 | NA                        | -        | -                                  | -                                  | -                                  |                      | &gt;3600             |
-|            | 0.76 | 175                       | -        | -                                  | -                                  | -                                  |                      | 4.56                 |
-| brock200-3 | 1    | 15                        | &gt;3600 | 3586.77                            | &gt;3600                           | &gt;3600                           | **35.5**             | &gt;3600             |
-|            | 0.95 | 18                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | **829**              | &gt;3600             |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.63 | NA                        | -        | -                                  | -                                  | -                                  |                      | &gt;3600             |
-|            | 0.62 | 179                       | -        | -                                  | -                                  | -                                  |                      | 0.324                |
-| brock200-4 | 1    | 17                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | **304**              | &gt;3600             |
-|            | 0.95 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|            | 0.68 | NA                        | -        | -                                  | -                                  | -                                  |                      | &gt;3600             |
-|            | 0.67 | 180                       | -        | -                                  | -                                  | -                                  |                      | 0.444                |
-| brock400-2 | 1    | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.95 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| brock400-4 | 1    | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.95 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| keller4    | 1    | 11                        | &gt;3600 | 1295.20                            | &gt;3600                           | 475.38                             | **12**               |                      |
-|            | 0.95 | 15                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | **159**              |                      |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| p-hat300-1 | 1    | 8                         | &gt;3600 | 2077.28                            | &gt;3600                           | 3.24                               | **0.119**            |                      |
-|            | 0.95 | 9                         | &gt;3600 | &gt;3600                           | &gt;3600                           | 3.53                               | **0.164**            |                      |
-|            | 0.90 | 11                        | &gt;3600 | &gt;3600                           | &gt;3600                           | 30.56                              | **0.579**            |                      |
-|            | 0.85 | 12                        | &gt;3600 | &gt;3600                           | &gt;3600                           | 358.16                             | **3.8**              |                      |
-|            | 0.80 | 15                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | **75**               |                      |
-| p-hat300-2 | 1    | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.95 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.90 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.85 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|            | 0.80 | NA                        | &gt;3600 | &gt;3600                           | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-
-## Table 3
-
-| Instance             | γ       | &#124;C<sup>*</sup>&#124; | **F3 [&#91;2&#93;](#reference-2)** | **RR [&#91;3&#93;](#reference-3)** | **Proposed ParCons** | **Proposed ParPeel** |
-| :------------------- | :-----: | :-----------------------: | :--------------------------------: | :--------------------------------: | :------------------: | :------------------: |
-| Erdos02              | 1       | 7                         | 38.97                              | 1.72                               | **0.193**            | &gt;3600             |
-| &#124;V&#124; = 6927 | 0.95    | 7                         | 56.72                              | 1.83                               | **0.209**            | &gt;3600             |
-| &#124;E&#124; = 8472 | 0.90    | 8                         | 39.64                              | 1.87                               | **0.223**            | &gt;3600             |
-| ρ = 0.0004           | 0.85    | 9                         | 113.77                             | 2.30                               | **0.320**            | &gt;3600             |
-|                      | 0.80    | 10                        | 27.70                              | 6.58                               | **0.355**            | &gt;3600             |
-|                      | 0.75    | 10                        | 38.45                              | 14.92                              | **5.52**             | &gt;3600             |
-|                      | 0.70    | 11                        | **23.28**                          | 134.52                             | 24.3                 | &gt;3600             |
-|                      | 0.65    | 13                        | **17.53**                          | 2437.39                            | 18.6                 | &gt;3600             |
-|                      | 0.60    | 14                        | **12.27**                          | &gt;3600                           | 93.7                 | &gt;3600             |
-|                      | 0.55    | 16                        | -                                  | -                                  | **550**              | &gt;3600             |
-|                      | 0.0006  |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                      | 0.0005  | 5,821                     | -                                  | -                                  | **ET**               | **ET**               |
-| Erdos971             | 1       | 7                         | 31.91                              | 0.03                               | **0.01**             | &gt;3600             |
-| &#124;V&#124; = 472  | 0.95    | 7                         | 51.13                              | 0.03                               | **0.01**             | &gt;3600             |
-| &#124;E&#124; = 1314 | 0.90    | 8                         | 39.89                              | 0.05                               | **0.013**            | &gt;3600             |
-| ρ = 0.0118           | 0.85    | 9                         | 14.00                              | 0.10                               | **0.018**            | &gt;3600             |
-|                      | 0.80    | 11                        | 6.88                               | 0.65                               | **0.027**            | &gt;3600             |
-|                      | 0.75    | 12                        | 5.55                               | 3.10                               | **0.037**            | &gt;3600             |
-|                      | 0.70    | 13                        | 9.38                               | 29.68                              | **0.101**            | &gt;3600             |
-|                      | 0.65    | 15                        | 3.66                               | 2020.25                            | **0.262**            | &gt;3600             |
-|                      | 0.60    | 17                        | 3.19                               | &gt;3600                           | **1.97**             | &gt;3600             |
-|                      | 0.55    |                           | -                                  | -                                  | **22.3**             | &gt;3600             |
-|                      | 0.015   |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                      | 0.014   |                           | -                                  | -                                  | **ET**               | **ET**               |
-| Erdos972             | 1       | 7                         | 8.56                               | 1.02                               | **0.132**            | &gt;3600             |
-| &#124;V&#124; = 5488 | 0.95    | 7                         | 12.55                              | 0.99                               | **0.115**            | &gt;3600             |
-| &#124;E&#124; = 7085 | 0.90    | 8                         | 8.02                               | 1.08                               | **0.126**            | &gt;3600             |
-| ρ = 0.0005           | 0.85    | 9                         | 4.36                               | 1.36                               | **0.200**            | &gt;3600             |
-|                      | 0.80    | 11                        | 2.75                               | 3.11                               | **0.262**            | &gt;3600             |
-|                      | 0.75    | 12                        | 2.73                               | 10.57                              | **2.53**             | &gt;3600             |
-|                      | 0.70    | 13                        | **2.66**                           | 211.07                             | 6.33                 | &gt;3600             |
-|                      | 0.65    | 14                        | **3.20**                           | &gt;3600                           | 14.8                 | &gt;3600             |
-|                      | 0.60    | 15                        | **2.80**                           | &gt;3600                           | 31.4                 | &gt;3600             |
-|                      | 0.55    | 17                        | -                                  | -                                  | **225.4**            | &gt;3600             |
-|                      | 0.0007  |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                      | 0.0006  | 4,860                     | -                                  | -                                  | **ET**               | **ET**               |
-| Erdos992             | 1       | 8                         | 9.91                               | 1.44                               | **0.142**            | &gt;3600             |
-| &#124;V&#124; = 6100 | 0.95    | 8                         | 6.72                               | 1.75                               | **0.199**            | &gt;3600             |
-| &#124;E&#124; = 7515 | 0.90    | 9                         | 7.06                               | 1.75                               | **0.148**            | &gt;3600             |
-| ρ = 0.0004           | 0.85    | 10                        | 4.36                               | 1.92                               | **0.216**            | &gt;3600             |
-|                      | 0.80    | 11                        | 4.05                               | 5.32                               | **0.344**            | &gt;3600             |
-|                      | 0.75    | 12                        | **2.77**                           | 34.49                              | 7.18                 | &gt;3600             |
-|                      | 0.70    | 13                        | **2.55**                           | 426.79                             | 12.17                | &gt;3600             |
-|                      | 0.65    | 14                        | **3.75**                           | &gt;3600                           | 24.8                 | &gt;3600             |
-|                      | 0.60    | 16                        | **3.09**                           | &gt;3600                           | 76.9                 | &gt;3600             |
-|                      | 0.50    | 17                        | -                                  | -                                  | **778.4**            | &gt;3600             |
-|                      | 0.0006  |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                      | 0.0005  | 5,181                     | -                                  | -                                  | **ET**               | **ET**               |
-| Eva                  | 1       | 4                         | 2.42                               | 1.85                               | **0.489**            | &gt;3600             |
-| &#124;V&#124; = 8497 | 0.95    | 4                         | 2.47                               | 1.64                               | **0.450**            | &gt;3600             |
-| &#124;E&#124; = 6711 | 0.90    | 4                         | 2.63                               | 1.63                               | **0.632**            | &gt;3600             |
-| ρ = 0.0002           | 0.85    | 4                         | 4.00                               | 1.54                               | **0.228**            | &gt;3600             |
-|                      | 0.80    | 5                         | 1.82                               | 1.70                               | **0.340**            | &gt;3600             |
-|                      | 0.75    | 5                         | 2.27                               | 1.66                               | **0.561**            | &gt;3600             |
-|                      | 0.70    | 5                         | 2.27                               | 1.54                               | **0.295**            | &gt;3600             |
-|                      | 0.65    | 6                         | **2.19**                           | 36.92                              | 3.2                  | &gt;3600             |
-|                      | 0.60    | 7                         | **1.80**                           | 39.81                              | 7.7                  | &gt;3600             |
-|                      | 0.50    | 9                         | -                                  | -                                  | **30.2**             | &gt;3600             |
-|                      | 0.00027 |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                      | 0.00025 | 7,327                     | -                                  | -                                  | **ET**               | **ET**               |
-
-## Table 4
-
-| Instance               | γ      | &#124;C<sup>*</sup>&#124; | **F3 [&#91;2&#93;](#reference-2)** | **RR [&#91;3&#93;](#reference-3)** | **Proposed ParCons** | **Proposed ParPeel** |
-| :--------------------- | :----: | :-----------------------: | :--------------------------------: | :--------------------------------: | :------------------: | :------------------: |
-| California             | 1      | 10                        | &gt;3600                           | 3.99                               | **0.243**            | &gt;3600             |
-| &#124;V&#124; = 9664   | 0.95   | 11                        | &gt;3600                           | 4.64                               | **0.268**            | &gt;3600             |
-| &#124;E&#124; = 15,969 | 0.90   | 12                        | &gt;3600                           | 5.09                               | **0.253**            | &gt;3600             |
-| ρ = 0.0003             | 0.85   | 13                        | &gt;3600                           | 5.45                               | **0.333**            | &gt;3600             |
-|                        | 0.80   | 13                        | &gt;3600                           | **44.81**                          | 46.94                | &gt;3600             |
-|                        | 0.75   | 14                        | &gt;3600                           | 1096.36                            | **21.54**            | &gt;3600             |
-|                        | 0.70   | 14                        | &gt;3600                           | 3024.54                            | **24.12**            | &gt;3600             |
-|                        | 0.65   | 15                        | &gt;3600                           | &gt;3600                           | **37.51**            | &gt;3600             |
-|                        | 0.60   | 16                        | &gt;3600                           | &gt;3600                           | **90.22**            | &gt;3600             |
-|                        | 0.55   | 17                        | -                                  | -                                  | **400**              | &gt;3600             |
-|                        | 0.0009 |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                        | 0.0008 | 6,318                     | -                                  | -                                  | **ET**               | **ET**               |
-| homer                  | 1      | 13                        | 18.81                              | 0.08                               | **0.0104**           | &gt;3600             |
-| &#124;V&#124; = 561    | 0.95   | 13                        | 11.39                              | 0.31                               | **0.034**            | &gt;3600             |
-| &#124;E&#124; = 1628   | 0.90   | 14                        | 9.14                               | 1.56                               | **0.045**            | &gt;3600             |
-| ρ = 0.0104             | 0.85   | 16                        | 2.72                               | 16.23                              | **0.087**            | &gt;3600             |
-|                        | 0.80   | 18                        | 2.05                               | 520.29                             | **0.491**            | &gt;3600             |
-|                        | 0.75   | 20                        | **1.20**                           | &gt;3600                           | 2.60                 | &gt;3600             |
-|                        | 0.70   | 22                        | **1.66**                           | &gt;3600                           | 24.4                 | &gt;3600             |
-|                        | 0.65   | 24                        | **1.45**                           | &gt;3600                           | 411                  | &gt;3600             |
-|                        | 0.60   | 27                        | **1.13**                           | &gt;3600                           | &gt;3600             | &gt;3600             |
-|                        | 0.012  |                           | -                                  | -                                  | &gt;3600             | &gt;3600             |
-|                        | 0.011  | 543                       | -                                  | -                                  | &gt;3600             | **14.9**             |
-| SmallW                 | 1      | 7                         | 28.45                              | 0.06                               | **0.023**            | &gt;3600             |
-| &#124;V&#124; = 396    | 0.95   | 8                         | 6.45                               | 0.06                               | **0.022**            | &gt;3600             |
-| &#124;E&#124; = 994    | 0.90   | 11                        | 2.73                               | 0.28                               | **0.031**            | &gt;3600             |
-| ρ = 0.0127             | 0.85   | 12                        | 1.88                               | 1.72                               | **0.036**            | &gt;3600             |
-|                        | 0.80   | 14                        | 1.50                               | 26.78                              | **0.062**            | &gt;3600             |
-|                        | 0.75   | 16                        | 0.97                               | 598.68                             | **0.236**            | &gt;3600             |
-|                        | 0.70   | 17                        | **0.83**                           | &gt;3600                           | 1.1                  | &gt;3600             |
-|                        | 0.65   | 19                        | **0.66**                           | &gt;3600                           | 15.8                 | &gt;3600             |
-|                        | 0.60   | 22                        | **0.66**                           | &gt;3600                           | 395                  | &gt;3600             |
-|                        | 0.070  | 156                       | -                                  | -                                  | &gt;3600             | **183.5**            |
-|                        | 0.065  | 164                       | -                                  | -                                  | &gt;3600             | **28.34**            |
-|                        | 0.060  | 173                       | -                                  | -                                  | &gt;3600             | **3.668**            |
-|                        | 0.055  |                           | -                                  | -                                  | &gt;3600             | **1.343**            |
-|                        | 0.050  | 194                       | -                                  | -                                  | &gt;3600             | **0.305**            |
-|                        | 0.045  | 207                       | -                                  | -                                  | &gt;3600             | **0.058**            |
-| email                  | 1      | 12                        | &gt;3600                           | 0.19                               | **0.020**            | &gt;3600             |
-| &#124;V&#124; = 1133   | 0.95   | 12                        | &gt;3600                           | 0.27                               | **0.036**            | &gt;3600             |
-| &#124;E&#124; = 5451   | 0.90   | 13                        | &gt;3600                           | 0.53                               | **0.043**            | &gt;3600             |
-| ρ = 0.0085             | 0.85   | 14                        | &gt;3600                           | 1.52                               | **0.052**            | &gt;3600             |
-|                        | 0.80   | 15                        | &gt;3600                           | 15.31                              | **0.452**            | &gt;3600             |
-|                        | 0.75   | 16                        | &gt;3600                           | 127.70                             | **0.939**            | &gt;3600             |
-|                        | 0.70   | 17                        | &gt;3600                           | 2258.96                            | **1.96**             | &gt;3600             |
-|                        | 0.65   | 18                        | 1993.52                            | &gt;3600                           | **8.07**             | &gt;3600             |
-|                        | 0.60   | 20                        | 2099.95                            | &gt;3600                           | **88.2**             | &gt;3600             |
-|                        | 0.0087 | 1,188                     | -                                  | -                                  | &gt;3600             | **4.6**              |
-|                        | 0.0086 | 1,125                     | -                                  | -                                  | **ET**               | **ET**               |
-| USAir97                | 1      | 22                        | &gt;3600                           | 727.24                             | **5.6**              |                      |
-| &#124;V&#124; = 332    | 0.95   | 29                        | **176.36**                         | &gt;3600                           | 639                  |                      |
-| &#124;E&#124; = 2126   | 0.90   | 35                        | **3.48**                           | &gt;3600                           | &gt;3600             |                      |
-| ρ = 0.0387             | 0.85   | 39                        | **1.19**                           | &gt;3600                           | &gt;3600             |                      |
-|                        | 0.80   | 43                        | **0.72**                           | &gt;3600                           | &gt;3600             |                      |
-|                        | 0.75   | 46                        | **0.52**                           | &gt;3600                           | &gt;3600             |                      |
-|                        | 0.70   | 49                        | **0.20**                           | &gt;3600                           | &gt;3600             |                      |
-|                        | 0.65   | 53                        | **0.20**                           | &gt;3600                           | &gt;3600             |                      |
-|                        | 0.60   | 57                        | **0.23**                           | &gt;3600                           | &gt;3600             |                      |
-
-## Table 5
-
-| Instance                    | γ    | &#124;C<sup>*</sup>&#124; | **F3 [&#91;2&#93;](#reference-2)** | **RR [&#91;3&#93;](#reference-3)** | **Proposed ParCons** | **Proposed ParPeel** |
-| :-------------------------- | :--: | :-----------------------: | :--------------------------------: | :--------------------------------: | :------------------: | :------------------: |
-| nemeth04                    | 1    | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| &#124;V&#124; = 9506        | 0.95 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| &#124;E&#124; = 192,651     | 0.90 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| ρ = 0.0043                  | 0.85 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|                             | 0.80 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|                             | 0.75 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|                             | 0.70 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|                             | 0.65 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-|                             | 0.60 | NA                        | &gt;3600                           | &gt;3600                           | &gt;3600             |                      |
-| vsp\_p0291\_seymourl\_iiasa | 1    | 5                         | &gt;3600                           | 12.33                              | **0.133**            |                      |
-| &#124;V&#124; = 10,498      | 0.95 | 5                         | &gt;3600                           | 12.08                              | **0.140**            |                      |
-| &#124;E&#124; = 53,868      | 0.90 | 6                         | &gt;3600                           | 12.28                              | **0.154**            |                      |
-| ρ = 0.0010                  | 0.85 | 7                         | &gt;3600                           | 12.55                              | **0.176**            |                      |
-|                             | 0.80 | 7                         | &gt;3600                           | 17.64                              | **0.323**            |                      |
-|                             | 0.75 | 9                         | &gt;3600                           | 23.10                              | **0.354**            |                      |
-|                             | 0.70 | 10                        | &gt;3600                           | 153.04                             | **1.1**              |                      |
-|                             | 0.65 | 11                        | &gt;3600                           | 2951.08                            | **9.73**             |                      |
-|                             | 0.60 | 13                        | &gt;3600                           | &gt;3600                           | **62.08**            |                      |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Instance</th>
+      <th align="center">γ</th>
+      <th align="center">|C<sup>*</sup>|</th>
+      <th align="center"><strong>F3 <a href="#ref-2">[2]</a></strong></th>
+      <th align="center"><strong>RR <a href="#ref-3">[3]</a></strong></th>
+      <th align="center"><strong>Proposed ParCons</strong></th>
+      <th align="center"><strong>Proposed ParPeel</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="12" align="left">Erdos02<br>|V| = 6927<br>|E| = 8472<br>ρ = 0.0004</td>
+      <td align="center">1</td>
+      <td align="center">7</td>
+      <td align="center">38.97</td>
+      <td align="center">1.72</td>
+      <td align="center"><strong>0.193</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">7</td>
+      <td align="center">56.72</td>
+      <td align="center">1.83</td>
+      <td align="center"><strong>0.209</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">8</td>
+      <td align="center">39.64</td>
+      <td align="center">1.87</td>
+      <td align="center"><strong>0.223</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">9</td>
+      <td align="center">113.77</td>
+      <td align="center">2.30</td>
+      <td align="center"><strong>0.320</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">10</td>
+      <td align="center">27.70</td>
+      <td align="center">6.58</td>
+      <td align="center"><strong>0.355</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">10</td>
+      <td align="center">38.45</td>
+      <td align="center">14.92</td>
+      <td align="center"><strong>5.52</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">11</td>
+      <td align="center"><strong>23.28</strong></td>
+      <td align="center">134.52</td>
+      <td align="center">24.3</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">13</td>
+      <td align="center"><strong>17.53</strong></td>
+      <td align="center">2437.39</td>
+      <td align="center">18.6</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">14</td>
+      <td align="center"><strong>12.27</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">93.7</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.55</td>
+      <td align="center">16</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>550</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0006</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0005</td>
+      <td align="center">5,821</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="12" align="left">Erdos971<br>|V| = 472<br>|E| = 1314<br>ρ = 0.0118</td>
+      <td align="center">1</td>
+      <td align="center">7</td>
+      <td align="center">31.91</td>
+      <td align="center">0.03</td>
+      <td align="center"><strong>0.01</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">7</td>
+      <td align="center">51.13</td>
+      <td align="center">0.03</td>
+      <td align="center"><strong>0.01</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">8</td>
+      <td align="center">39.89</td>
+      <td align="center">0.05</td>
+      <td align="center"><strong>0.013</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">9</td>
+      <td align="center">14.00</td>
+      <td align="center">0.10</td>
+      <td align="center"><strong>0.018</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">11</td>
+      <td align="center">6.88</td>
+      <td align="center">0.65</td>
+      <td align="center"><strong>0.027</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">12</td>
+      <td align="center">5.55</td>
+      <td align="center">3.10</td>
+      <td align="center"><strong>0.037</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">13</td>
+      <td align="center">9.38</td>
+      <td align="center">29.68</td>
+      <td align="center"><strong>0.101</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">15</td>
+      <td align="center">3.66</td>
+      <td align="center">2020.25</td>
+      <td align="center"><strong>0.262</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">17</td>
+      <td align="center">3.19</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>1.97</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.55</td>
+      <td align="center">20</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>22.3</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.015</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.014</td>
+      <td align="center">433</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="12" align="left">Erdos972<br>|V| = 5488<br>|E| = 7085<br>ρ = 0.0005</td>
+      <td align="center">1</td>
+      <td align="center">7</td>
+      <td align="center">8.56</td>
+      <td align="center">1.02</td>
+      <td align="center"><strong>0.132</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">7</td>
+      <td align="center">12.55</td>
+      <td align="center">0.99</td>
+      <td align="center"><strong>0.115</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">8</td>
+      <td align="center">8.02</td>
+      <td align="center">1.08</td>
+      <td align="center"><strong>0.126</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">9</td>
+      <td align="center">4.36</td>
+      <td align="center">1.36</td>
+      <td align="center"><strong>0.200</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">11</td>
+      <td align="center">2.75</td>
+      <td align="center">3.11</td>
+      <td align="center"><strong>0.262</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">12</td>
+      <td align="center">2.73</td>
+      <td align="center">10.57</td>
+      <td align="center"><strong>2.53</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">13</td>
+      <td align="center"><strong>2.66</strong></td>
+      <td align="center">211.07</td>
+      <td align="center">6.33</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">14</td>
+      <td align="center"><strong>3.20</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">14.8</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">15</td>
+      <td align="center"><strong>2.80</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">31.4</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.55</td>
+      <td align="center">17</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>225.4</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0007</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0006</td>
+      <td align="center">4,860</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="12" align="left">Erdos992<br>|V| = 6100<br>|E| = 7515<br>ρ = 0.0004</td>
+      <td align="center">1</td>
+      <td align="center">8</td>
+      <td align="center">9.91</td>
+      <td align="center">1.44</td>
+      <td align="center"><strong>0.142</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">8</td>
+      <td align="center">6.72</td>
+      <td align="center">1.75</td>
+      <td align="center"><strong>0.199</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">9</td>
+      <td align="center">7.06</td>
+      <td align="center">1.75</td>
+      <td align="center"><strong>0.148</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">10</td>
+      <td align="center">4.36</td>
+      <td align="center">1.92</td>
+      <td align="center"><strong>0.216</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">11</td>
+      <td align="center">4.05</td>
+      <td align="center">5.32</td>
+      <td align="center"><strong>0.344</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">12</td>
+      <td align="center"><strong>2.77</strong></td>
+      <td align="center">34.49</td>
+      <td align="center">7.18</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">13</td>
+      <td align="center"><strong>2.55</strong></td>
+      <td align="center">426.79</td>
+      <td align="center">12.17</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">14</td>
+      <td align="center"><strong>3.75</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">24.8</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">16</td>
+      <td align="center"><strong>3.09</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">76.9</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">17</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>778.4</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0006</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0005</td>
+      <td align="center">5,181</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="12" align="left">Eva<br>|V| = 8497<br>|E| = 6711<br>ρ = 0.0002</td>
+      <td align="center">1</td>
+      <td align="center">4</td>
+      <td align="center">2.42</td>
+      <td align="center">1.85</td>
+      <td align="center"><strong>0.489</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">4</td>
+      <td align="center">2.47</td>
+      <td align="center">1.64</td>
+      <td align="center"><strong>0.450</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">4</td>
+      <td align="center">2.63</td>
+      <td align="center">1.63</td>
+      <td align="center"><strong>0.632</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">4</td>
+      <td align="center">4.00</td>
+      <td align="center">1.54</td>
+      <td align="center"><strong>0.228</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">5</td>
+      <td align="center">1.82</td>
+      <td align="center">1.70</td>
+      <td align="center"><strong>0.340</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">5</td>
+      <td align="center">2.27</td>
+      <td align="center">1.66</td>
+      <td align="center"><strong>0.561</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">5</td>
+      <td align="center">2.27</td>
+      <td align="center">1.54</td>
+      <td align="center"><strong>0.295</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">6</td>
+      <td align="center"><strong>2.19</strong></td>
+      <td align="center">36.92</td>
+      <td align="center">3.2</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">7</td>
+      <td align="center"><strong>1.80</strong></td>
+      <td align="center">39.81</td>
+      <td align="center">7.7</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.50</td>
+      <td align="center">9</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>30.2</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.00027</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.00025</td>
+      <td align="center">7,327</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="12" align="left">California<br>|V| = 9664<br>|E| = 15,969<br>ρ = 0.0003</td>
+      <td align="center">1</td>
+      <td align="center">10</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3.99</td>
+      <td align="center"><strong>0.243</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">11</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">4.64</td>
+      <td align="center"><strong>0.268</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">5.09</td>
+      <td align="center"><strong>0.253</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">13</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">5.45</td>
+      <td align="center"><strong>0.333</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">13</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>44.81</strong></td>
+      <td align="center">46.94</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">14</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1096.36</td>
+      <td align="center"><strong>21.54</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">14</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">3024.54</td>
+      <td align="center"><strong>24.12</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">15</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>37.51</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">16</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>90.22</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.55</td>
+      <td align="center">17</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>400</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0009</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0008</td>
+      <td align="center">6,318</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="11" align="left">homer<br>|V| = 561<br>|E| = 1628<br>ρ = 0.0104</td>
+      <td align="center">1</td>
+      <td align="center">13</td>
+      <td align="center">18.81</td>
+      <td align="center">0.08</td>
+      <td align="center"><strong>0.0104</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">13</td>
+      <td align="center">11.39</td>
+      <td align="center">0.31</td>
+      <td align="center"><strong>0.034</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">14</td>
+      <td align="center">9.14</td>
+      <td align="center">1.56</td>
+      <td align="center"><strong>0.045</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">16</td>
+      <td align="center">2.72</td>
+      <td align="center">16.23</td>
+      <td align="center"><strong>0.087</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">18</td>
+      <td align="center">2.05</td>
+      <td align="center">520.29</td>
+      <td align="center"><strong>0.491</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">20</td>
+      <td align="center"><strong>1.20</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">2.60</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">22</td>
+      <td align="center"><strong>1.66</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">24.4</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">24</td>
+      <td align="center"><strong>1.45</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">411</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">27</td>
+      <td align="center"><strong>1.13</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.012</td>
+      <td align="center">NA</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.011</td>
+      <td align="center">543</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>14.9</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="15" align="left">SmallW<br>|V| = 396<br>|E| = 994<br>ρ = 0.0127</td>
+      <td align="center">1</td>
+      <td align="center">7</td>
+      <td align="center">28.45</td>
+      <td align="center">0.06</td>
+      <td align="center"><strong>0.023</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">8</td>
+      <td align="center">6.45</td>
+      <td align="center">0.06</td>
+      <td align="center"><strong>0.022</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">11</td>
+      <td align="center">2.73</td>
+      <td align="center">0.28</td>
+      <td align="center"><strong>0.031</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">12</td>
+      <td align="center">1.88</td>
+      <td align="center">1.72</td>
+      <td align="center"><strong>0.036</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">14</td>
+      <td align="center">1.50</td>
+      <td align="center">26.78</td>
+      <td align="center"><strong>0.062</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">16</td>
+      <td align="center">0.97</td>
+      <td align="center">598.68</td>
+      <td align="center"><strong>0.236</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">17</td>
+      <td align="center"><strong>0.83</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1.1</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">19</td>
+      <td align="center"><strong>0.66</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">15.8</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">22</td>
+      <td align="center"><strong>0.66</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">395</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.070</td>
+      <td align="center">156</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>183.5</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.065</td>
+      <td align="center">164</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>28.34</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.060</td>
+      <td align="center">173</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>3.668</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.055</td>
+      <td align="center">183</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>1.343</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.050</td>
+      <td align="center">194</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.305</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.045</td>
+      <td align="center">207</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.058</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="11" align="left">email<br>|V| = 1133<br>|E| = 5451<br>ρ = 0.0085</td>
+      <td align="center">1</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">0.19</td>
+      <td align="center"><strong>0.020</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">12</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">0.27</td>
+      <td align="center"><strong>0.036</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">13</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">0.53</td>
+      <td align="center"><strong>0.043</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">14</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">1.52</td>
+      <td align="center"><strong>0.052</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">15</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">15.31</td>
+      <td align="center"><strong>0.452</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">16</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">127.70</td>
+      <td align="center"><strong>0.939</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">17</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">2258.96</td>
+      <td align="center"><strong>1.96</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">18</td>
+      <td align="center">1993.52</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>8.07</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">20</td>
+      <td align="center">2099.95</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>88.2</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.0087</td>
+      <td align="center">1,118</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>4.6</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.0086</td>
+      <td align="center">1,125</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="14" align="left">USAir97<br>|V| = 332<br>|E| = 2126<br>ρ = 0.0387</td>
+      <td align="center">1</td>
+      <td align="center">22</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">727.24</td>
+      <td align="center"><strong>5.6</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">29</td>
+      <td align="center"><strong>176.36</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">639</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">35</td>
+      <td align="center"><strong>3.48</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">39</td>
+      <td align="center"><strong>1.19</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">43</td>
+      <td align="center"><strong>0.72</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">46</td>
+      <td align="center"><strong>0.52</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">49</td>
+      <td align="center"><strong>0.20</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">53</td>
+      <td align="center"><strong>0.20</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">57</td>
+      <td align="center"><strong>0.23</strong></td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.045</td>
+      <td align="center">306</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center"><strong>ET</strong></td>
+      <td align="center"><strong>ET</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.044</td>
+      <td align="center">309</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>595.9</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.043</td>
+      <td align="center">313</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.484</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.042</td>
+      <td align="center">317</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.039</strong></td>
+    </tr>
+    <tr>
+      <td align="center">0.041</td>
+      <td align="center">321</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>0.045</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="9" align="left">nemeth04<br>|V| = 9506<br>|E| = 192,651<br>ρ = 0.0043</td>
+      <td align="center">1</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">NA</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td rowspan="9" align="left">vsp_p0291_seymourl_iiasa<br>|V| = 10,498<br>|E| = 53,868<br>ρ = 0.0010</td>
+      <td align="center">1</td>
+      <td align="center">5</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">12.33</td>
+      <td align="center"><strong>0.133</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.95</td>
+      <td align="center">5</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">12.08</td>
+      <td align="center"><strong>0.140</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.90</td>
+      <td align="center">6</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">12.28</td>
+      <td align="center"><strong>0.154</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.85</td>
+      <td align="center">7</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">12.55</td>
+      <td align="center"><strong>0.176</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.80</td>
+      <td align="center">7</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">17.64</td>
+      <td align="center"><strong>0.323</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.75</td>
+      <td align="center">9</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">23.10</td>
+      <td align="center"><strong>0.354</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.70</td>
+      <td align="center">10</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">153.04</td>
+      <td align="center"><strong>1.1</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.65</td>
+      <td align="center">11</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">2951.08</td>
+      <td align="center"><strong>9.73</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+    <tr>
+      <td align="center">0.60</td>
+      <td align="center">13</td>
+      <td align="center">&gt;3600</td>
+      <td align="center">&gt;3600</td>
+      <td align="center"><strong>62.08</strong></td>
+      <td align="center">&gt;3600</td>
+    </tr>
+  </tbody>
+</table>
 
 ## References
 
-### Reference 1
+<a name="ref-1"></a>[1] Jeffrey Pattillo, Alexander Veremyev, Sergiy Butenko, and Vladimir Boginski. (2013). On the maximum quasi-clique problem. *Discrete Applied Mathematics*, vol. 161, no. 1, pp. 244–257. DOI: [10.1016/j.dam.2012.07.019](https://doi.org/10.1016/j.dam.2012.07.019).
 
-Jeffrey Pattillo, Alexander Veremyev, Sergiy Butenko, and Vladimir Boginski. (2013). On the maximum quasi-clique problem. *Discrete Applied Mathematics*, vol. 161, no. 1, pp. 244–257.
+<a name="ref-2"></a>[2] Alexander Veremyev, Oleg Prokopyev, Sergiy Butenko, and Eduardo Pasiliao. (2016). Exact MIP-based approaches for finding maximum quasi-cliques and dense subgraphs. *Computational Optimization and Applications*, vol. 64. DOI: [10.1007/s10589-015-9804-y](https://doi.org/10.1007/s10589-015-9804-y).
 
-DOI: [10.1016/j.dam.2012.07.019](https://doi.org/10.1016/j.dam.2012.07.019).
-
-[Publisher article](https://www.sciencedirect.com/science/article/pii/S0166218X12002843).
-
-### Reference 2
-
-Alexander Veremyev, Oleg Prokopyev, Sergiy Butenko, and Eduardo Pasiliao. (2016). Exact MIP-based approaches for finding maximum quasi-cliques and dense subgraphs. *Computational Optimization and Applications*, vol. 64.
-
-DOI: [10.1007/s10589-015-9804-y](https://doi.org/10.1007/s10589-015-9804-y).
-
-### Reference 3
-
-Celso Ribeiro and José Riveaux Merino. (2019). An exact algorithm for the maximum quasi-clique problem. *International Transactions in Operational Research*, vol. 26.
-
-DOI: [10.1111/itor.12637](https://doi.org/10.1111/itor.12637).
+<a name="ref-3"></a>[3] Celso Ribeiro and José Riveaux Merino. (2019). An exact algorithm for the maximum quasi-clique problem. *International Transactions in Operational Research*, vol. 26. DOI: [10.1111/itor.12637](https://doi.org/10.1111/itor.12637).
