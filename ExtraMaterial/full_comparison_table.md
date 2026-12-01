@@ -1,11 +1,5 @@
 # Full comparison table
 
-Computational results for F1, F3, RR, B&B, Proposed ParCons, and Proposed ParPeel. The five tables follow the order and structure of the original LaTeX tables.
-
-**Contents:** [Table 1](#table-1) · [Table 2](#table-2) · [Table 3](#table-3) · [Table 4](#table-4) · [Table 5](#table-5) · [References](#references)
-
-**Note:** Bold entries, `ET`, `NA`, hyphens, blank cells, and numerical values are retained as in the original tables. Blank instance cells continue the preceding instance group.
-
 
 ## Table 1
 
